@@ -1,0 +1,254 @@
+[
+  {
+    "id": "doubt-yourself",
+    "title": "Open when you doubt yourself.",
+    "category": "Courage",
+    "greeting": "Dear Muthe,",
+    "body": [
+      "I wish you could step outside your own head for a moment and see the person I see. Self-doubt has a quiet way of shrinking everything you have already survived, learned, and figured out.",
+      "You have faced unfamiliar things before, felt unsure before, and still found a way through. Doubt isn't proof that you aren't capable—it usually just means you care about doing well.",
+      "You don't need absolute confidence to move forward. Quiet willingness is enough."
+    ],
+    "gentle_action": "Write down one small thing you once felt unsure about that you now handle with ease.",
+    "closing": "Always cheering for you,",
+    "signature": "Priyam"
+  },
+  {
+    "id": "lost-about-career",
+    "title": "Open when you feel lost about your career.",
+    "category": "Direction",
+    "greeting": "Dear Muthe,",
+    "body": [
+      "It is completely okay not to have a neat five-year plan pinned to the wall. Real paths rarely look straight when you are standing in the middle of them.",
+      "Whether you choose to pursue further studies, try something hands-on, shift directions, or pause to think—none of those choices trap you forever. You are building experience, not writing a permanent verdict on who you are.",
+      "Right now, you only need to look for what feels genuinely worth exploring next."
+    ],
+    "gentle_action": "Pick one topic or role you feel even slightly curious about and read about it for fifteen minutes—no commitment required.",
+    "closing": "Right beside you,",
+    "signature": "Priyam"
+  },
+  {
+    "id": "dont-know-what-next",
+    "title": "Open when you don't know what to do next.",
+    "category": "Direction",
+    "greeting": "Dear Muthe,",
+    "body": [
+      "When too many options sit in front of you at once, even simple choices can feel heavy. That fog doesn't mean you're stuck forever; it usually means your mind has been carrying too much noise.",
+      "You don't have to solve the whole year this afternoon. Shrink the horizon back down to today, or even just this next hour.",
+      "Sometimes the next right step is simply drinking water, stepping away from the screen, and letting the dust settle."
+    ],
+    "gentle_action": "Choose just one tiny, doable thing for today—even tidying your desk or going for a short walk counts.",
+    "closing": "One step at a time,",
+    "signature": "Priyam"
+  },
+  {
+    "id": "feel-behind",
+    "title": "Open when you feel behind in life.",
+    "category": "Perspective",
+    "greeting": "Dear Muthe,",
+    "body": [
+      "There is no universal timetable you are late for. Everyone starts with different maps, different responsibilities, and different seasons of clarity.",
+      "Taking time to think deeply about what you actually want is not falling behind—it is how you build a life that actually fits you instead of one borrowed from someone else.",
+      "You are right on time for your own story."
+    ],
+    "gentle_action": "Close social media for the evening and spend twenty minutes doing something slow that you genuinely enjoy.",
+    "closing": "With patience and love,",
+    "signature": "Priyam"
+  },
+  {
+    "id": "compare-yourself",
+    "title": "Open when you compare yourself to others.",
+    "category": "Perspective",
+    "greeting": "Dear Muthe,",
+    "body": [
+      "When you look at someone else's highlights, you never see their private doubts, their lucky breaks, or the things they are quietly still trying to figure out.",
+      "Your path doesn't need to look like anyone else's to be meaningful. What suits you—your curiosity, your pace, your values—cannot be fairly measured against another person's timeline.",
+      "Be gentle with the version of you that is still growing."
+    ],
+    "gentle_action": "Notice one thing you genuinely appreciate about your own journey this past year.",
+    "closing": "Always proud of who you are,",
+    "signature": "Priyam"
+  },
+  {
+    "id": "feel-like-giving-up",
+    "title": "Open when you feel like giving up.",
+    "category": "Strength",
+    "greeting": "Dear Muthe,",
+    "body": [
+      "When you've been carrying something heavy for too long, wanting to put it down is a very human feeling. Please don't judge yourself for feeling tired of trying.",
+      "Pausing is not quitting. Stepping back to breathe, catch your footing, and remember why you cared in the first place is sometimes the bravest choice you can make.",
+      "You don't have to carry everything alone today. Let today be lighter."
+    ],
+    "gentle_action": "Take a full break from whatever is draining you right now. Come back to it tomorrow with fresh eyes—or ask someone you trust to talk it through.",
+    "closing": "Holding space for you,",
+    "signature": "Priyam"
+  },
+  {
+    "id": "nothing-goes-to-plan",
+    "title": "Open when nothing goes according to plan.",
+    "category": "Resilience",
+    "greeting": "Dear Muthe,",
+    "body": [
+      "It's frustrating when you put genuine thought and effort into something and it still tilts sideways. Let yourself feel annoyed for a little while—you don't have to pretend it's fine immediately.",
+      "Plans are just our best guesses made with the information we had at the time. A detour doesn't erase the effort you invested or what you learned along the way.",
+      "Some of the best turns in life arrive disguised as inconveniences."
+    ],
+    "gentle_action": "Give yourself ten quiet minutes to reset, then jot down what is still within your control.",
+    "closing": "Here through every detour,",
+    "signature": "Priyam"
+  },
+  {
+    "id": "make-a-mistake",
+    "title": "Open when you make a mistake.",
+    "category": "Grace",
+    "greeting": "Dear Muthe,",
+    "body": [
+      "Take a breath. A mistake is an event, not a definition of your character. Anyone who is learning, deciding, and trying new things is going to slip sometimes.",
+      "You don't need to replay it on an endless loop to prove that you care. Take the honest lesson from it, make things right if needed, and let yourself move forward.",
+      "I still believe in you just as much as I did before it happened."
+    ],
+    "gentle_action": "Ask yourself: 'How would I speak to someone I love if they made this exact mistake?' Offer yourself that same kindness.",
+    "closing": "With grace and warmth,",
+    "signature": "Priyam"
+  },
+  {
+    "id": "scared-of-future",
+    "title": "Open when you are scared of the future.",
+    "category": "Courage",
+    "greeting": "Dear Muthe,",
+    "body": [
+      "Uncertainty has a way of painting every unknown chapter in the worst possible colours. It's easy to forget that the future also holds things you haven't even imagined enjoying yet.",
+      "You don't have to be ready today for every problem two years from now. You will meet future challenges with a wiser, steadier version of yourself than the one reading this.",
+      "Right now, you are safe in this moment, and you are allowed to take it slowly."
+    ],
+    "gentle_action": "Name three things that are steady and true right here, right now, in your room or in your life.",
+    "closing": "Steady beside you,",
+    "signature": "Priyam"
+  },
+  {
+    "id": "feel-exhausted",
+    "title": "Open when you feel exhausted.",
+    "category": "Rest",
+    "greeting": "Dear Muthe,",
+    "body": [
+      "If your mind feels full and your body feels heavy, please don't force yourself to keep pushing just to feel productive. Exhaustion is a signal, not a weakness.",
+      "You do not have to earn rest by completing a checklist. Rest is part of taking care of the person who makes all your plans possible.",
+      "Close the tabs, quiet the noise, and let yourself simply exist for a while."
+    ],
+    "gentle_action": "Have something warm to drink, stretch your shoulders, and give yourself permission to do absolutely nothing for the next hour.",
+    "closing": "Sending you quiet calm,",
+    "signature": "Priyam"
+  },
+  {
+    "id": "cannot-sleep",
+    "title": "Open when you cannot sleep.",
+    "category": "Rest",
+    "greeting": "Dear Muthe,",
+    "body": [
+      "Thoughts always sound louder after midnight, don't they? Questions that feel manageable in daylight suddenly feel urgent when the house is quiet.",
+      "Nothing needs to be solved tonight. Tomorrow-you is much better equipped to sort through whatever is circling in your head right now.",
+      "Even lying still with your eyes closed and letting your breathing slow down gives your mind gentle relief."
+    ],
+    "gentle_action": "Try breathing in slowly for 4 counts, holding gently for 4, and exhaling for 6—just four times. Let the rest wait until morning.",
+    "closing": "Wishing you peaceful rest,",
+    "signature": "Priyam"
+  },
+  {
+    "id": "need-motivation",
+    "title": "Open when you need motivation.",
+    "category": "Encouragement",
+    "greeting": "Dear Muthe,",
+    "body": [
+      "Waiting to feel intensely inspired usually takes far longer than simply starting softly. You don't need a dramatic burst of energy today—just a gentle nudge.",
+      "Think about how quietly rewarding it feels to finish even one small piece of something you've been postponing. Start small enough that it feels almost effortless.",
+      "And remember: you're doing this to build a life that excites you, not to impress an invisible judge."
+    ],
+    "gentle_action": "Set a timer for just 10 minutes and begin the smallest part of the task. You have full permission to stop when it rings.",
+    "closing": "Rooting for you always,",
+    "signature": "Priyam"
+  },
+  {
+    "id": "achieve-something",
+    "title": "Open when you achieve something.",
+    "category": "Celebration",
+    "greeting": "Dear Muthe,",
+    "body": [
+      "Stop for a second and really let this sink in! Don't rush straight to the next goal without noticing what you just did.",
+      "Whether it feels huge or quietly meaningful, it took your time, effort, and persistence to get here. I hope you feel genuine warmth in your chest right now.",
+      "I'm smiling just imagining how this moment feels for you."
+    ],
+    "gentle_action": "Record this in your Little Wins journal so you can look back on it on tougher days.",
+    "closing": "So genuinely happy for you,",
+    "signature": "Priyam"
+  },
+  {
+    "id": "proud-of-yourself",
+    "title": "Open when you are proud of yourself.",
+    "category": "Celebration",
+    "greeting": "Dear Muthe,",
+    "body": [
+      "Oh, how I love this letter being opened. Being proud of yourself is such a healthy, grounded feeling—please don't shrink it down or explain it away.",
+      "You deserve to celebrate your own growth, your discipline, your honesty, and your resilience. Hold on to this memory; it belongs completely to you.",
+      "Thank you for letting yourself feel how far you've come."
+    ],
+    "gentle_action": "Treat yourself to something small that makes you smile today—a favourite snack, a song, or an unhurried evening.",
+    "closing": "Proud of you right alongside you,",
+    "signature": "Priyam"
+  },
+  {
+    "id": "feel-lonely",
+    "title": "Open when you feel lonely.",
+    "category": "Warmth",
+    "greeting": "Dear Muthe,",
+    "body": [
+      "Loneliness can sneak in even on ordinary, busy days—especially when you feel like you're wrestling with decisions that no one else can make for you.",
+      "I hope this little page reminds you that you are deeply cared for, even in the quiet moments when I'm not right across from you.",
+      "You don't always have to have something clever or cheerful to say to reach out. A simple hello is always welcome."
+    ],
+    "gentle_action": "Send a quick message to someone you love—or step outside for a few minutes and let yourself feel connected to the world around you.",
+    "closing": "Never as alone as it feels,",
+    "signature": "Priyam"
+  },
+  {
+    "id": "miss-me",
+    "title": "Open when you miss me.",
+    "category": "Warmth",
+    "greeting": "Dear Muthe,",
+    "body": [
+      "If you're opening this, know that you're probably on my mind too. Missing someone is just proof of how meaningful the moments we share really are.",
+      "I'm grateful for our conversations, our quiet laughs, and the way ordinary days feel warmer with you in them.",
+      "Hold on to a favourite memory of us for a minute—I'm right there in spirit."
+    ],
+    "gentle_action": "Tell me one tiny thing that reminded you of me today, whenever you feel like it.",
+    "closing": "Missing you softly too,",
+    "signature": "Priyam"
+  },
+  {
+    "id": "need-a-hug",
+    "title": "Open when you need a hug.",
+    "category": "Warmth",
+    "greeting": "Dear Muthe,",
+    "body": [
+      "Consider this the warmest, longest, quietest hug wrapped up in words. No advice, no checklists, no questions to answer right now.",
+      "Just let your shoulders drop away from your ears, unclench your jaw, and take one slow, comforting breath.",
+      "Whatever kind of day it has been, you are safe, loved, and appreciated—exactly as you are."
+    ],
+    "gentle_action": "If you'd like, visit the little 'Need a hug?' corner on the homepage—you can receive a virtual hug or gently send me a hug request.",
+    "closing": "Wrapping you in warmth,",
+    "signature": "Priyam"
+  },
+  {
+    "id": "want-to-smile",
+    "title": "Open when you simply want to smile.",
+    "category": "Joy",
+    "greeting": "Dear Muthe,",
+    "body": [
+      "Just a gentle little reminder that you don't need a crisis or a milestone to open a letter from me. Ordinary cheerful moments deserve love notes too.",
+      "I hope something unexpectedly nice happens to you today—a really good cup of tea, a song you forgot you loved, cool evening air, or a laugh that catches you off guard.",
+      "And just in case no one has told you yet today: I really, really appreciate you."
+    ],
+    "gentle_action": "Put on a song that instantly lifts your mood and smile at how far you've already made it.",
+    "closing": "Sending you a big smile,",
+    "signature": "Priyam"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "curiosity",
+    "title": "Your curiosity.",
+    "description": "The way you keep asking honest questions and genuinely want to understand how things work—not just accept surface answers."
+  },
+  {
+    "id": "intelligence",
+    "title": "Your intelligence.",
+    "description": "How thoughtfully you think things through, notice subtle details, and look at decisions from more than one angle."
+  },
+  {
+    "id": "creativity",
+    "title": "Your creativity.",
+    "description": "The fresh perspective you bring to problems and everyday ideas, finding paths that others might overlook."
+  },
+  {
+    "id": "willingness-to-learn",
+    "title": "Your willingness to learn.",
+    "description": "Even when something feels unfamiliar or intimidating, you stay open to growing, trying, and getting better."
+  },
+  {
+    "id": "potential",
+    "title": "Your potential.",
+    "description": "Not just what you could achieve someday, but how naturally you are already capable of shaping a meaningful life."
+  },
+  {
+    "id": "ordinary-moments",
+    "title": "Your ability to make ordinary moments special.",
+    "description": "Simple conversations, small routines, and quiet days somehow feel warmer and more memorable when you are part of them."
+  },
+  {
+    "id": "perseverance",
+    "title": "The way you keep trying even when things feel uncertain.",
+    "description": "It takes quiet courage to keep showing up while you are still figuring things out. I notice that, and I admire it deeply."
+  }
+]
