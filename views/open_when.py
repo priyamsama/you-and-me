@@ -45,7 +45,6 @@ def render_open_when_page(settings: AppSettings) -> None:
             title=active_letter.get("title", ""),
             greeting=active_letter.get("greeting", f"Dear {settings.recipient_name},"),
             paragraphs=active_letter.get("body", []),
-            gentle_action=active_letter.get("gentle_action", ""),
             closing=active_letter.get("closing"),
             signature=active_letter.get("signature"),
             handwritten_body=False,

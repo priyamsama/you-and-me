@@ -4,13 +4,12 @@
     "title": "Open when your brain has 47 tabs open.",
     "category": "Courage",
     "greeting": "Dear Muthe,",
-    "body": ["Master's poganuma, job continue pannanuma, vera ethachum try pannanuma... ellathaiyum ore naal-la decide panna nee enna supercomputer-ah?",
-            "Unakku genuinely enna interesting-ah irukku nu first paaru. Mathatha appuram paathukalam.",
-            "I know you're capable of figuring things out. Athuvaraikkum konjam olunga saapdu, thoongu."
-     ],
-    "gentle_action": "Write down one small thing you once felt unsure about that you now handle with ease.",
-    "closing": "Always cheering for you,",
-    "signature": "Priyam"
+    "body": ["Enna muthe, marubadiyum unna neeye underestimate pannitiya?",
+              "Unakku un talent theriyama irukkalam. Aana un kooda pesura enakku theriyum. Sila neram nee pesura vishayangalai ketkumbothu, ivanukku epdi ivlo vishayam theriyuthu nu yosichiruken.",
+              "Unakku ellame theriyanum nu avasiyam illa. Theriyatha vishayathai kathukka unakku ability irukku. Athu pothum.",
+              "Konjam unna neeyum appreciate panniko da" ],
+    "closing": "Seri, unna praise pannathu pothum. Romba scene podatha,",
+    "signature": "Un pattu kutty ♡"
   },
   {
     "id": "lost-about-career",
@@ -18,13 +17,13 @@
     "category": "Direction",
     "greeting": "Dear Muthe,",
     "body": [
-      "It is completely okay not to have a neat five-year plan pinned to the wall. Real paths rarely look straight when you are standing in the middle of them.",
-      "Whether you choose to pursue further studies, try something hands-on, shift directions, or pause to think—none of those choices trap you forever. You are building experience, not writing a permanent verdict on who you are.",
-      "Right now, you only need to look for what feels genuinely worth exploring next."
+      "Master's poganuma, job continue pannanuma, vera ethachum try pannanuma nu yosichu yosichu un brain tired ahiirukum",
+      "Aana unakku pidikkatha oru vazhiya, mathavanga athula successful ah irukkanga endathukaha choose pannatha.",
+      "Unakku enna interesting ah irukku, enna kathukkanum, epdi oru life venum nu yosichu paaru.",
+      "PhD pannalum, Master's pannalum, rendume pannalana kooda nee nee than."
     ],
-    "gentle_action": "Pick one topic or role you feel even slightly curious about and read about it for fifteen minutes—no commitment required.",
-    "closing": "Right beside you,",
-    "signature": "Priyam"
+    "closing": "Un qualification ah vida unmela enakku nambikkai irukku.",
+    "signature": "-Your unofficial cheerleader"
   },
   {
     "id": "dont-know-what-next",
@@ -32,27 +31,25 @@
     "category": "Direction",
     "greeting": "Dear Muthe,",
     "body": [
-      "When too many options sit in front of you at once, even simple choices can feel heavy. That fog doesn't mean you're stuck forever; it usually means your mind has been carrying too much noise.",
-      "You don't have to solve the whole year this afternoon. Shrink the horizon back down to today, or even just this next hour.",
-      "Sometimes the next right step is simply drinking water, stepping away from the screen, and letting the dust settle."
+      "okay oru experiment pannuvama?",
+      "3 vishiyatha yosi 1st enaku enna venum 2nd uh enaku enna vendam 3rd uh ipo ennala enna panna mudiyum ",
+      "1st obviously perumbalum unaku answer therinju irukathu paravala 2nd uh kattayam kandu pidichudu ellathukum answer theditu than strat pannuvenu nikkatha "
     ],
-    "gentle_action": "Choose just one tiny, doable thing for today—even tidying your desk or going for a short walk counts.",
-    "closing": "One step at a time,",
-    "signature": "Priyam"
+    "closing": "ipo website mooditu poi seiya vendiyatha paru da vendru.....",
+    "signature": "Un unpaid advisor( apdinu nane sollikiren)"
   },
   {
     "id": "feel-behind",
-    "title": "Open when you feel behind in life.",
+    "title": "Romba useless ah iruken nu yosikum pothu thiranthu paaru",
     "category": "Perspective",
     "greeting": "Dear Muthe,",
     "body": [
-      "There is no universal timetable you are late for. Everyone starts with different maps, different responsibilities, and different seasons of clarity.",
-      "Taking time to think deeply about what you actually want is not falling behind—it is how you build a life that actually fits you instead of one borrowed from someone else.",
-      "You are right on time for your own story."
+      "evan epdi pona namakenna yar yaro enna ennavo pannitu than irukanathukunu...",
+      "sila peru etho oru plan la oditu irukanka athe mari namalum summa illala plan poduvam oduvam ",
+      "late ana ipo enna evanuku poi oomba pora overall namaku namma life mela satisfaction venum athuku late analum paravala na soru potu paathukuren"
     ],
-    "gentle_action": "Close social media for the evening and spend twenty minutes doing something slow that you genuinely enjoy.",
-    "closing": "With patience and love,",
-    "signature": "Priyam"
+    "closing": "Unakku un life pidichirukkanum. Athuthan mukkiyam,",
+    "signature": "- Pattu kutty"
   },
   {
     "id": "compare-yourself",
@@ -60,13 +57,12 @@
     "category": "Perspective",
     "greeting": "Dear Muthe,",
     "body": [
-      "When you look at someone else's highlights, you never see their private doubts, their lucky breaks, or the things they are quietly still trying to figure out.",
-      "Your path doesn't need to look like anyone else's to be meaningful. What suits you—your curiosity, your pace, your values—cannot be fairly measured against another person's timeline.",
-      "Be gentle with the version of you that is still growing."
+      "naathari compare panratha vida maatiya da cheththappayale.......",
+      "compare panratha nippatu da manguni mandaiya ",
+      "Also, enakku unna pidichirukku. Athu un LinkedIn profile paathu illa.hmm atha create pannathe nan than "
     ],
-    "gentle_action": "Notice one thing you genuinely appreciate about your own journey this past year.",
-    "closing": "Always proud of who you are,",
-    "signature": "Priyam"
+    "closing": "Someone who likes you for being you",
+    "signature": "ammu"
   },
   {
     "id": "feel-like-giving-up",
@@ -74,55 +70,56 @@
     "category": "Strength",
     "greeting": "Dear Muthe,",
     "body": [
-      "When you've been carrying something heavy for too long, wanting to put it down is a very human feeling. Please don't judge yourself for feeling tired of trying.",
-      "Pausing is not quitting. Stepping back to breathe, catch your footing, and remember why you cared in the first place is sometimes the bravest choice you can make.",
-      "You don't have to carry everything alone today. Let today be lighter."
+      "Innaiku romba tired ah irukkiya muthe?",
+      "Sila vishiyangala continue pannanuma vendama nu decide panrathukku munnadi, nee tired ah irukkiya illa genuinely interest illaya nu yosichu paaru.",
+      "Rendukkum difference irukku. tired ah iruntha rest edu. Interest illana vera vazhi explore pannu. ",
+      "Unakku pidikkatha vishayathai force panni seiyanum nu naan solla maaten."
+    
     ],
-    "gentle_action": "Take a full break from whatever is draining you right now. Come back to it tomorrow with fresh eyes—or ask someone you trust to talk it through.",
-    "closing": "Holding space for you,",
-    "signature": "Priyam"
+    "closing": "Aana oru bad day la un whole future pathi decision edukatha.",
+    "signature": "— Un pattu kutty"
   },
   {
     "id": "nothing-goes-to-plan",
-    "title": "Open when nothing goes according to plan.",
+    "title": "Plan sothapitta ?",
     "category": "Resilience",
     "greeting": "Dear Muthe,",
     "body": [
-      "It's frustrating when you put genuine thought and effort into something and it still tilts sideways. Let yourself feel annoyed for a little while—you don't have to pretend it's fine immediately.",
-      "Plans are just our best guesses made with the information we had at the time. A detour doesn't erase the effort you invested or what you learned along the way.",
-      "Some of the best turns in life arrive disguised as inconveniences."
+      "A sothapina enna z vara plan podalam illiya a1 a2 nu poite irukalam mokka joke than paravala siri",
+      "whats the plan for attack nu ketta Attack is the plan nu solu ondum illaiya apothaiku paduthu thoongu",
+      "Enna thappu nadanthuchu, enna un control la irunthuchu, enna un control la illai nu separate panni paaru."
     ],
-    "gentle_action": "Give yourself ten quiet minutes to reset, then jot down what is still within your control.",
-    "closing": "Here through every detour,",
-    "signature": "Priyam"
+    "closing": "Mathatha nenachu unna neeye torture pannatha.",
+    "signature": "— Your favourite disturbance"
   },
   {
     "id": "make-a-mistake",
-    "title": "Open when you make a mistake.",
+    "title": "puthusa saniya iluthutu vanthutiya ? ",
     "category": "Grace",
     "greeting": "Dear Muthe,",
     "body": [
-      "Take a breath. A mistake is an event, not a definition of your character. Anyone who is learning, deciding, and trying new things is going to slip sometimes.",
-      "You don't need to replay it on an endless loop to prove that you care. Take the honest lesson from it, make things right if needed, and let yourself move forward.",
-      "I still believe in you just as much as I did before it happened."
+      "Congratulation !!! valamaiya panrathu thane saniyana baniyan la potutu suthtura alu thane ",
+      "sani vainala vanthu iruntha its okay avanum ethachum panni irupainka so no worry",
+      "Avan kidakuraan mairandi ....",
+      "nee thappu theriyama panni iruntha okay but therije than panra na solrathuku ondum illa vangiko sothadiya "
     ],
-    "gentle_action": "Ask yourself: 'How would I speak to someone I love if they made this exact mistake?' Offer yourself that same kindness.",
     "closing": "With grace and warmth,",
-    "signature": "Priyam"
+    "signature": "Peace"
   },
   {
     "id": "scared-of-future",
     "title": "Open when you are scared of the future.",
     "category": "Courage",
-    "greeting": "Dear Muthe,",
+    "greeting": "Muthe,",
     "body": [
-      "Uncertainty has a way of painting every unknown chapter in the worst possible colours. It's easy to forget that the future also holds things you haven't even imagined enjoying yet.",
-      "You don't have to be ready today for every problem two years from now. You will meet future challenges with a wiser, steadier version of yourself than the one reading this.",
-      "Right now, you are safe in this moment, and you are allowed to take it slowly."
+      "Un future epdi irukkum nu enakkum theriyathu. Unakkum theriyathu.",
+      "Naan ellame kandippa nalla nadakkum nu guarantee kudukka maaten.",
+      "Aana ethachum unexpected ah nadantha, athai handle panna unakku ability irukku nu namburen.",
+      "Suppose nala pinna sethu poiten na intha website usefulla irukum ",
+      "future la kooda irukanum nu asa than but thalavithi enka kootitu poi nammala vida pokuthu nu therila la but atha pathi neicha ipo irukathu veenakidum nu thane yosikkama ipo irukatha anubavikiram aathe mari than ellame ...."
     ],
-    "gentle_action": "Name three things that are steady and true right here, right now, in your room or in your life.",
-    "closing": "Steady beside you,",
-    "signature": "Priyam"
+    "closing": "Aana innum nee discover pannatha niraiya nalla vishayangalum irukkalam la?",
+    "signature": "— Someone who believes in you"
   },
   {
     "id": "feel-exhausted",
@@ -130,13 +127,12 @@
     "category": "Rest",
     "greeting": "Dear Muthe,",
     "body": [
-      "If your mind feels full and your body feels heavy, please don't force yourself to keep pushing just to feel productive. Exhaustion is a signal, not a weakness.",
-      "You do not have to earn rest by completing a checklist. Rest is part of taking care of the person who makes all your plans possible.",
-      "Close the tabs, quiet the noise, and let yourself simply exist for a while."
+      "Official permission slip.Muthu is hereby permitted to:",
+      "Do absolutely nothing for a while.Eat something he likes.Sleep without feeling guilty.Ignore unnecessary responsibilities until tomorrow.Stop pretending to be a fully functioning machine.",
+      "Poi olunga saaptu thoongu da"
     ],
-    "gentle_action": "Have something warm to drink, stretch your shoulders, and give yourself permission to do absolutely nothing for the next hour.",
-    "closing": "Sending you quiet calm,",
-    "signature": "Priyam"
+    "closing": "This is an order.",
+    "signature": "— Pattu kutty, Department of Unsolicited Instructions"
   },
   {
     "id": "cannot-sleep",
@@ -148,7 +144,6 @@
       "Nothing needs to be solved tonight. Tomorrow-you is much better equipped to sort through whatever is circling in your head right now.",
       "Even lying still with your eyes closed and letting your breathing slow down gives your mind gentle relief."
     ],
-    "gentle_action": "Try breathing in slowly for 4 counts, holding gently for 4, and exhaling for 6—just four times. Let the rest wait until morning.",
     "closing": "Wishing you peaceful rest,",
     "signature": "Priyam"
   },
@@ -162,7 +157,6 @@
       "Think about how quietly rewarding it feels to finish even one small piece of something you've been postponing. Start small enough that it feels almost effortless.",
       "And remember: you're doing this to build a life that excites you, not to impress an invisible judge."
     ],
-    "gentle_action": "Set a timer for just 10 minutes and begin the smallest part of the task. You have full permission to stop when it rings.",
     "closing": "Rooting for you always,",
     "signature": "Priyam"
   },
@@ -176,7 +170,6 @@
       "Whether it feels huge or quietly meaningful, it took your time, effort, and persistence to get here. I hope you feel genuine warmth in your chest right now.",
       "I'm smiling just imagining how this moment feels for you."
     ],
-    "gentle_action": "Record this in your Little Wins journal so you can look back on it on tougher days.",
     "closing": "So genuinely happy for you,",
     "signature": "Priyam"
   },
@@ -190,7 +183,6 @@
       "You deserve to celebrate your own growth, your discipline, your honesty, and your resilience. Hold on to this memory; it belongs completely to you.",
       "Thank you for letting yourself feel how far you've come."
     ],
-    "gentle_action": "Treat yourself to something small that makes you smile today—a favourite snack, a song, or an unhurried evening.",
     "closing": "Proud of you right alongside you,",
     "signature": "Priyam"
   },
@@ -204,7 +196,6 @@
       "I hope this little page reminds you that you are deeply cared for, even in the quiet moments when I'm not right across from you.",
       "You don't always have to have something clever or cheerful to say to reach out. A simple hello is always welcome."
     ],
-    "gentle_action": "Send a quick message to someone you love—or step outside for a few minutes and let yourself feel connected to the world around you.",
     "closing": "Never as alone as it feels,",
     "signature": "Priyam"
   },
@@ -218,7 +209,6 @@
       "I'm grateful for our conversations, our quiet laughs, and the way ordinary days feel warmer with you in them.",
       "Hold on to a favourite memory of us for a minute—I'm right there in spirit."
     ],
-    "gentle_action": "Tell me one tiny thing that reminded you of me today, whenever you feel like it.",
     "closing": "Missing you softly too,",
     "signature": "Priyam"
   },
@@ -232,7 +222,6 @@
       "Just let your shoulders drop away from your ears, unclench your jaw, and take one slow, comforting breath.",
       "Whatever kind of day it has been, you are safe, loved, and appreciated—exactly as you are."
     ],
-    "gentle_action": "If you'd like, visit the little 'Need a hug?' corner on the homepage—you can receive a virtual hug or gently send me a hug request.",
     "closing": "Wrapping you in warmth,",
     "signature": "Priyam"
   },
@@ -246,7 +235,6 @@
       "I hope something unexpectedly nice happens to you today—a really good cup of tea, a song you forgot you loved, cool evening air, or a laugh that catches you off guard.",
       "And just in case no one has told you yet today: I really, really appreciate you."
     ],
-    "gentle_action": "Put on a song that instantly lifts your mood and smile at how far you've already made it.",
     "closing": "Sending you a big smile,",
     "signature": "Priyam"
   }

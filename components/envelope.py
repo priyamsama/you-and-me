@@ -76,17 +76,11 @@ def render_letter_paper(
     paragraphs: list[str],
     closing: Optional[str] = DEFAULT_CLOSING,
     signature: Optional[str] = DEFAULT_SIGNATURE,
-    gentle_action: str = "",
     handwritten_body: bool = False,
 ) -> None:
     """Render a full handwritten/stationery letter card with escaped text."""
     body_cls = "letter-handwritten" if handwritten_body else "letter-body"
     para_html = "".join(f"<p>{escape_html_paragraphs(p)}</p>" for p in paragraphs if p)
-    action_html = (
-        f'<div class="letter-action-note"><strong>A gentle thought:</strong> {escape_html(gentle_action)}</div>'
-        if gentle_action
-        else ""
-    )
     meta_html = f'<div class="letter-meta">{escape_html(meta)}</div>' if meta else ""
     title_html = f'<h2 class="letter-title">{escape_html(title)}</h2>' if title else ""
     signature_html = build_signature_html(closing=closing, signature=signature)
@@ -98,7 +92,6 @@ def render_letter_paper(
             {title_html}
             <div class="letter-greeting">{escape_html(greeting)}</div>
             <div class="{body_cls}">{para_html}</div>
-            {action_html}
             {signature_html}
         </div>
         """,
