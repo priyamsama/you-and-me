@@ -1,14 +1,13 @@
 [
   {
     "id": "doubt-yourself",
-    "title": "Open when you doubt yourself.",
+    "title": "Open when your brain has 47 tabs open.",
     "category": "Courage",
     "greeting": "Dear Muthe,",
-    "body": [
-      "I wish you could step outside your own head for a moment and see the person I see. Self-doubt has a quiet way of shrinking everything you have already survived, learned, and figured out.",
-      "You have faced unfamiliar things before, felt unsure before, and still found a way through. Doubt isn't proof that you aren't capable—it usually just means you care about doing well.",
-      "You don't need absolute confidence to move forward. Quiet willingness is enough."
-    ],
+    "body": ["Master's poganuma, job continue pannanuma, vera ethachum try pannanuma... ellathaiyum ore naal-la decide panna nee enna supercomputer-ah?",
+            "Unakku genuinely enna interesting-ah irukku nu first paaru. Mathatha appuram paathukalam.",
+            "I know you're capable of figuring things out. Athuvaraikkum konjam olunga saapdu, thoongu."
+     ],
     "gentle_action": "Write down one small thing you once felt unsure about that you now handle with ease.",
     "closing": "Always cheering for you,",
     "signature": "Priyam"

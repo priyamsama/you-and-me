@@ -2,8 +2,11 @@
 
 from __future__ import annotations
 
+from typing import Optional
+
 import streamlit as st
 
+from components.signature import DEFAULT_CLOSING, DEFAULT_SIGNATURE, build_signature_html
 from utils.content_loader import load_svg
 from utils.validators import escape_html, escape_html_paragraphs
 
@@ -71,8 +74,8 @@ def render_letter_paper(
     title: str,
     greeting: str,
     paragraphs: list[str],
-    closing: str,
-    signature: str,
+    closing: Optional[str] = DEFAULT_CLOSING,
+    signature: Optional[str] = DEFAULT_SIGNATURE,
     gentle_action: str = "",
     handwritten_body: bool = False,
 ) -> None:
@@ -86,6 +89,7 @@ def render_letter_paper(
     )
     meta_html = f'<div class="letter-meta">{escape_html(meta)}</div>' if meta else ""
     title_html = f'<h2 class="letter-title">{escape_html(title)}</h2>' if title else ""
+    signature_html = build_signature_html(closing=closing, signature=signature)
 
     st.markdown(
         f"""
@@ -95,9 +99,7 @@ def render_letter_paper(
             <div class="letter-greeting">{escape_html(greeting)}</div>
             <div class="{body_cls}">{para_html}</div>
             {action_html}
-            <div class="letter-signature">
-                {escape_html(closing)}<br/>{escape_html(signature)}
-            </div>
+            {signature_html}
         </div>
         """,
         unsafe_allow_html=True,

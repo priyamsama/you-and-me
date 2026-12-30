@@ -8,6 +8,7 @@ from components.cards import render_countdown_card, render_reminder_card
 from components.envelope import render_hero_envelope, render_letter_paper, render_page_header
 from components.navigation import navigate_to
 from components.notifications import render_banner
+from components.signature import build_signature_html
 from services.telegram_service import send_hug_request, validate_telegram_config
 from utils.config import AppSettings
 from utils.content_loader import (
@@ -49,8 +50,8 @@ def render_home_page(settings: AppSettings) -> None:
             title=welcome.get("title", "Happy New Year, Muthe!"),
             greeting=welcome.get("greeting", "Dear Muthe,"),
             paragraphs=welcome.get("paragraphs", []),
-            closing=welcome.get("closing", "With love,"),
-            signature=welcome.get("signature", settings.sender_name),
+            closing=welcome.get("closing"),
+            signature=welcome.get("signature"),
             handwritten_body=False,
         )
         c1, c2, c3 = st.columns([1, 1.6, 1])
@@ -208,7 +209,7 @@ def _render_hug_section(settings: AppSettings) -> None:
                     Imagine the warmest, quietest hug—no rush, no expectations, nothing you need to explain.
                     Let your shoulders soften and take one slow breath. You are deeply appreciated, just as you are.
                 </p>
-                <div class="letter-signature" style="margin-top:0.8rem;">Always yours in warmth, {escape_html(settings.sender_name)}</div>
+                {build_signature_html(closing="Always yours in warmth,", signature=f"{settings.sender_name} ♡", centered=True, margin_top="0.9rem")}
             </div>
             """,
             unsafe_allow_html=True,

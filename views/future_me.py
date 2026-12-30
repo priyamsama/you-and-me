@@ -9,6 +9,7 @@ import streamlit as st
 from components.cards import render_countdown_card
 from components.envelope import render_hero_envelope, render_letter_paper, render_page_header
 from components.notifications import render_banner
+from components.signature import build_signature_html
 from services.reflection_service import (
     build_six_month_summary,
     export_achievements_json,
@@ -291,6 +292,7 @@ def _render_reflection_tab(today, settings: AppSettings) -> None:
                 <div class="letter-paper">
                     <div class="letter-meta">Opened {escape_html(format_display_date(cap.unlock_at))}</div>
                     <div class="letter-handwritten"><p>{escape_html_paragraphs(cap.content)}</p></div>
+                    {build_signature_html(closing="With hope,", signature=settings.recipient_name)}
                 </div>
                 """,
                 unsafe_allow_html=True,
@@ -308,7 +310,7 @@ def _render_reflection_tab(today, settings: AppSettings) -> None:
         title=closing.get("title", "Six Months Later"),
         greeting=closing.get("greeting", f"Dearest {settings.recipient_name},"),
         paragraphs=closing.get("paragraphs", []),
-        closing=closing.get("closing", "With all my warmth,"),
-        signature=closing.get("signature", settings.sender_name),
+        closing=closing.get("closing"),
+        signature=closing.get("signature"),
         handwritten_body=False,
     )

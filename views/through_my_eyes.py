@@ -8,6 +8,7 @@ import streamlit as st
 
 from components.cards import render_appreciation_card
 from components.envelope import render_page_header
+from components.signature import build_signature_html
 from utils.config import AppSettings
 from utils.content_loader import load_through_my_eyes
 from utils.validators import escape_html
@@ -48,6 +49,7 @@ def render_through_my_eyes_page(settings: AppSettings) -> None:
                     <p style="font-family:'Lora',Georgia,serif;font-size:1.06rem;line-height:1.85;margin:0;">
                         {escape_html(chosen.get("description", ""))}
                     </p>
+                    {build_signature_html(closing=chosen.get("closing"), signature=chosen.get("signature"), centered=True, margin_top="0.9rem")}
                 </div>
                 """,
                 unsafe_allow_html=True,

@@ -49,8 +49,8 @@ def render_monthly_letters_page(settings: AppSettings) -> None:
             title=active["month_name"],
             greeting=active["greeting"],
             paragraphs=active["paragraphs"],
-            closing=active["closing"],
-            signature=active["signature"],
+            closing=active.get("closing"),
+            signature=active.get("signature"),
             handwritten_body=False,
         )
         return

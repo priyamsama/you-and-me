@@ -45,7 +45,7 @@ def load_welcome_letter() -> dict[str, Any]:
             "greeting": "Dear Muthe,",
             "paragraphs": ["I believe in you."],
             "closing": "With love,",
-            "signature": "Priyam",
+            "signature": "Priyam ♡",
             "envelope_label": "For Muthe",
         },
     )
@@ -109,8 +109,8 @@ def get_monthly_letters_view_state(reference_date: date) -> list[dict[str, Any]]
         if unlocked:
             entry["greeting"] = item.get("greeting", "Dear Muthe,")
             entry["paragraphs"] = item.get("paragraphs", [])
-            entry["closing"] = item.get("closing", "With love,")
-            entry["signature"] = item.get("signature", "Priyam")
+            entry["closing"] = item.get("closing") or "With love,"
+            entry["signature"] = item.get("signature") or "Priyam ♡"
         result.append(entry)
 
     return result
@@ -133,7 +133,7 @@ def load_closing_letter() -> dict[str, Any]:
             "subtitle": "A quiet closing note",
             "greeting": "Dearest Muthe,",
             "paragraphs": ["Keep coming back whenever you need a quiet place to breathe."],
-            "closing": "With all my warmth,",
-            "signature": "Priyam",
+            "closing": "With love,",
+            "signature": "Priyam ♡",
         },
     )
