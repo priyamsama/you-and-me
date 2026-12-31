@@ -287,14 +287,13 @@ def _render_reflection_tab(today, settings: AppSettings) -> None:
     if summary["unlocked_capsules"]:
         st.markdown("<h3 style='font-weight:500;margin-top:1.2rem;'>Unlocked Time Capsule</h3>", unsafe_allow_html=True)
         for cap in summary["unlocked_capsules"]:
+            cap_sig = build_signature_html(closing="With hope,", signature=settings.recipient_name)
             st.markdown(
-                f"""
-                <div class="letter-paper">
-                    <div class="letter-meta">Opened {escape_html(format_display_date(cap.unlock_at))}</div>
-                    <div class="letter-handwritten"><p>{escape_html_paragraphs(cap.content)}</p></div>
-                    {build_signature_html(closing="With hope,", signature=settings.recipient_name)}
-                </div>
-                """,
+                '<div class="letter-paper">'
+                f'<div class="letter-meta">Opened {escape_html(format_display_date(cap.unlock_at))}</div>'
+                f'<div class="letter-handwritten"><p>{escape_html_paragraphs(cap.content)}</p></div>'
+                f'{cap_sig}'
+                '</div>',
                 unsafe_allow_html=True,
             )
     elif summary["sealed_capsule_count"] > 0:

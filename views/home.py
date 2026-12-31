@@ -201,17 +201,21 @@ def _render_hug_section(settings: AppSettings) -> None:
             st.rerun()
 
     if st.session_state.get("show_virtual_hug"):
+        hug_sig = build_signature_html(
+            closing="Always yours in warmth,",
+            signature=f"{settings.sender_name} ♡",
+            centered=True,
+            margin_top="0.9rem",
+        )
         st.markdown(
-            f"""
-            <div class="letter-paper" style="max-width:620px;text-align:center;margin-top:1rem;">
-                <div class="letter-greeting" style="margin-bottom:0.4rem;">Come here, {escape_html(settings.recipient_name)}.</div>
-                <p style="font-family:'Lora',Georgia,serif;font-size:1.02rem;line-height:1.85;margin-bottom:0.6rem;">
-                    Imagine the warmest, quietest hug—no rush, no expectations, nothing you need to explain.
-                    Let your shoulders soften and take one slow breath. You are deeply appreciated, just as you are.
-                </p>
-                {build_signature_html(closing="Always yours in warmth,", signature=f"{settings.sender_name} ♡", centered=True, margin_top="0.9rem")}
-            </div>
-            """,
+            '<div class="letter-paper" style="max-width:620px;text-align:center;margin-top:1rem;">'
+            f'<div class="letter-greeting" style="margin-bottom:0.4rem;">Come here, {escape_html(settings.recipient_name)}.</div>'
+            '<p style="font-family:\'Lora\',Georgia,serif;font-size:1.02rem;line-height:1.85;margin-bottom:0.6rem;">'
+            'Imagine the warmest, quietest hug—no rush, no expectations, nothing you need to explain. '
+            'Let your shoulders soften and take one slow breath. You are deeply appreciated, just as you are.'
+            '</p>'
+            f'{hug_sig}'
+            '</div>',
             unsafe_allow_html=True,
         )
         if st.button("Close this hug note", key="close_virtual_hug_btn"):

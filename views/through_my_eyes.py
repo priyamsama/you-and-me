@@ -39,19 +39,23 @@ def render_through_my_eyes_page(settings: AppSettings) -> None:
     if highlighted_id:
         chosen = next((c for c in cards if c.get("id") == highlighted_id), None)
         if chosen:
+            card_sig = build_signature_html(
+                closing=chosen.get("closing"),
+                signature=chosen.get("signature"),
+                centered=True,
+                margin_top="0.9rem",
+            )
             st.markdown(
-                f"""
-                <div class="letter-paper" style="max-width:660px;text-align:center;margin-top:0.9rem;">
-                    <div class="letter-meta">Just for you right now</div>
-                    <h2 style="font-family:'Caveat',cursive;font-size:2.15rem;color:#8E564E;margin:0.2rem 0 0.7rem;">
-                        {escape_html(chosen.get("title", ""))}
-                    </h2>
-                    <p style="font-family:'Lora',Georgia,serif;font-size:1.06rem;line-height:1.85;margin:0;">
-                        {escape_html(chosen.get("description", ""))}
-                    </p>
-                    {build_signature_html(closing=chosen.get("closing"), signature=chosen.get("signature"), centered=True, margin_top="0.9rem")}
-                </div>
-                """,
+                '<div class="letter-paper" style="max-width:660px;text-align:center;margin-top:0.9rem;">'
+                '<div class="letter-meta">Just for you right now</div>'
+                '<h2 style="font-family:\'Caveat\',cursive;font-size:2.15rem;color:#8E564E;margin:0.2rem 0 0.7rem;">'
+                f'{escape_html(chosen.get("title", ""))}'
+                '</h2>'
+                '<p style="font-family:\'Lora\',Georgia,serif;font-size:1.06rem;line-height:1.85;margin:0;">'
+                f'{escape_html(chosen.get("description", ""))}'
+                '</p>'
+                f'{card_sig}'
+                '</div>',
                 unsafe_allow_html=True,
             )
 

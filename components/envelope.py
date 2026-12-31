@@ -85,15 +85,13 @@ def render_letter_paper(
     title_html = f'<h2 class="letter-title">{escape_html(title)}</h2>' if title else ""
     signature_html = build_signature_html(closing=closing, signature=signature)
 
-    st.markdown(
-        f"""
-        <div class="letter-paper">
-            {meta_html}
-            {title_html}
-            <div class="letter-greeting">{escape_html(greeting)}</div>
-            <div class="{body_cls}">{para_html}</div>
-            {signature_html}
-        </div>
-        """,
-        unsafe_allow_html=True,
+    html_block = (
+        '<div class="letter-paper">'
+        f"{meta_html}"
+        f"{title_html}"
+        f'<div class="letter-greeting">{escape_html(greeting)}</div>'
+        f'<div class="{body_cls}">{para_html}</div>'
+        f"{signature_html}"
+        "</div>"
     )
+    st.markdown(html_block, unsafe_allow_html=True)
