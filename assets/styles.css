@@ -725,8 +725,84 @@ div[data-baseweb="select"] > div {
   border-top: 1px solid rgba(198, 167, 125, 0.35);
 }
 
+/* Vintage Top Navigation Bar (Desktop & Mobile) */
+.st-key-top-navbar {
+  background: rgba(251, 248, 243, 0.92);
+  border: 1px solid rgba(198, 167, 125, 0.65);
+  border-radius: 16px;
+  padding: 0.45rem 0.55rem;
+  margin: 0 auto 1.35rem;
+  box-shadow: 0 4px 16px rgba(73, 56, 47, 0.06);
+  position: sticky;
+  top: 0.5rem;
+  z-index: 90;
+  backdrop-filter: blur(8px);
+}
+
+.st-key-top-navbar [data-testid="stHorizontalBlock"] {
+  gap: 0.3rem !important;
+  flex-wrap: wrap !important;
+  justify-content: center !important;
+}
+
+.st-key-top-navbar [data-testid="column"],
+.st-key-top-navbar [data-testid="stColumn"] {
+  flex: 1 1 auto !important;
+  min-width: fit-content !important;
+}
+
+.st-key-top-navbar .stButton > button {
+  padding: 0.38rem 0.72rem !important;
+  font-size: 0.78rem !important;
+  min-height: 36px !important;
+  white-space: nowrap !important;
+  box-shadow: none !important;
+  border-color: rgba(198, 167, 125, 0.45) !important;
+}
+
+.st-key-top-navbar .stButton > button[kind="primary"] {
+  box-shadow: 0 3px 10px rgba(167, 107, 98, 0.25) !important;
+}
+
+.st-key-mobile-logout-bar {
+  display: none !important;
+}
+
 /* Responsive tweaks for mobile */
 @media (max-width: 680px) {
+  section[data-testid="stSidebar"] {
+    display: none !important;
+  }
+
+  .st-key-top-navbar {
+    position: relative;
+    top: 0;
+    padding: 0.45rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .st-key-top-navbar [data-testid="stHorizontalBlock"] {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 0.35rem !important;
+  }
+
+  .st-key-top-navbar .stButton > button {
+    font-size: 0.8rem !important;
+    min-height: 40px !important;
+    width: 100% !important;
+  }
+
+  .st-key-mobile-logout-bar {
+    display: block !important;
+    margin: 0 0 0.9rem;
+  }
+
+  .st-key-mobile-logout-bar .stButton > button {
+    min-height: 38px !important;
+    font-size: 0.78rem !important;
+  }
+
   .block-container {
     padding-top: 1.3rem !important;
     padding-left: 0.85rem !important;

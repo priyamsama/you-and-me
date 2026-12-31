@@ -9,7 +9,7 @@ from __future__ import annotations
 import streamlit as st
 
 from components.cards import render_footer_whisper
-from components.navigation import render_navigation
+from components.navigation import render_navigation, render_top_navbar
 from components.notifications import render_banner
 from services.authentication import is_authenticated
 from services.database import init_db
@@ -79,6 +79,7 @@ def main() -> None:
         auth_enabled=settings.auth_configured,
         recipient_name=settings.recipient_name,
     )
+    render_top_navbar(auth_enabled=settings.auth_configured)
     _dispatch_page(active_page, settings)
     render_footer_whisper(settings.sender_name)
 
