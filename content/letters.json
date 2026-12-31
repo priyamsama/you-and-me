@@ -136,35 +136,37 @@
   },
   {
     "id": "cannot-sleep",
-    "title": "Open when you cannot sleep.",
+    "title": "Thookam varalaya ? .... inka vaa",
     "category": "Rest",
-    "greeting": "Dear Muthe,",
+    "greeting": "Kutti kunje",
     "body": [
-      "Thoughts always sound louder after midnight, don't they? Questions that feel manageable in daylight suddenly feel urgent when the house is quiet.",
-      "Nothing needs to be solved tonight. Tomorrow-you is much better equipped to sort through whatever is circling in your head right now.",
-      "Even lying still with your eyes closed and letting your breathing slow down gives your mind gentle relief."
+      "enna sir midnight masalava ?  ... unmoolaiyila mandaikulla ipo elathaiyum potu olapatha nala bittu padama yosi....",
+      "problem ellam epo yosicha enna orediya morning yosi ipo thoonku ",
+      "Phone ah keezh vachutu comfortable ah paduthu nama rendu perum oru aala produce panna epdi irukum nu yosichu paaru process ah sollala output ah sonnen bloddy rascal".
+      "ilati nama farm vaikirathu epdi nu idea pannu epdiyellam maadu meikalam nu "
     ],
-    "closing": "Wishing you peaceful rest,",
-    "signature": "Priyam"
+    "closing": "Good night mutheee",
+    "signature": "— Un pattu kutty ♡"
   },
   {
     "id": "need-motivation",
-    "title": "Open when you need motivation.",
+    "title": "Theeya vela seiyanum kumaruu....",
     "category": "Encouragement",
     "greeting": "Dear Muthe,",
     "body": [
-      "Waiting to feel intensely inspired usually takes far longer than simply starting softly. You don't need a dramatic burst of energy today—just a gentle nudge.",
-      "Think about how quietly rewarding it feels to finish even one small piece of something you've been postponing. Start small enough that it feels almost effortless.",
-      "And remember: you're doing this to build a life that excites you, not to impress an invisible judge."
+      "Sorry motivational speaker not available right now ",
+      "ana oru idea romba nala pannanum nu yosichutu iruka matter ethum iruntha pesama atha try pannu ipothaiku ",
+      "for just 10 to 20 min mudikka ellam thevai illa ",
+      "thirumba thirumba intha letter ellam padichutu irukatha loosu mari odu ankala "
     ],
-    "closing": "Rooting for you always,",
-    "signature": "Priyam"
+    "closing": "sho sho",
+    "signature": "- Priyams"
   },
   {
     "id": "achieve-something",
     "title": "Open when you achieve something.",
     "category": "Celebration",
-    "greeting": "Dear Muthe,",
+    "greeting": "Awwww.... Muthe,",
     "body": [
       "Stop for a second and really let this sink in! Don't rush straight to the next goal without noticing what you just did.",
       "Whether it feels huge or quietly meaningful, it took your time, effort, and persistence to get here. I hope you feel genuine warmth in your chest right now.",
